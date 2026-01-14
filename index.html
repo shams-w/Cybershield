@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CyberShield | Cyber Security Awareness</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="preconnect" href="CSS/bootstrap.min.css">
+  <!-- CSS -->
+   <link rel="stylesheet" href="css/all.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<!-- Stars Background -->
+<canvas id="stars"></canvas>
+
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="index.html">CyberShield</a>
+
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="threats.html">Threats</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="password.html">Passwords</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="quiz.html">Quiz</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="safe-browsing.html">Safe</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+
+
+        <li class="nav-item dropdown me-1">
+            <a class="nav-link dropdown-toggle"
+               href="#"
+               id="topicsDropdown">
+              Topics
+            </a>
+             <ul class="dropdown-menu dropdown-menu-dark"  aria-labelledby="topicsDropdown">
+                <li><a class="dropdown-item" href="#">Malware</a></li>
+                <li><a class="dropdown-item" href="#">Phishing</a></li>
+                <li><a class="dropdown-item" href="#">Network Attacks</a></li>
+              </ul>
+            </li>
+
+
+      </ul>
+
+      <form class="d-flex ms-3" role="search">
+
+            <input class="form-control form-control-sm me-2"
+                  type="search"
+                  placeholder="Search..">
+             <button class="btn btn-outline-info btn-sm" type="submit">
+              Search
+            </button>
+
+       </form>
+
+       
+<!-- Login button in header -->
+      <label for="loginToggle" class="login-link btn">Login</label>
+      <input type="checkbox" id="loginToggle" hidden>
+
+<!-- Overlay -->
+      <div class="overlay"></div>
+
+<!-- Login box -->
+      <div class="login-box" id="loginBox">
+        <h4>Login</h4>
+        <input type="text" id="name" placeholder="Name">
+        <input type="email" id="email" placeholder="Email">
+        <button id="registerBtn">Register</button>
+     </div>
+
+<!-- Success message -->
+     <div class="success-box" id="successBox">
+         <p>Registration successful ✅</p>
+         <button id="okBtn">OK</button>
+      </div>
+
+
+  </div>
+</nav>
+
+
+
+
+
+<!-- Hero Section -->
+
+<section class="slider">
+
+  <div class="sliderhero">
+
+      <div class="list">
+
+         <img src="image/photo.jpg"  class="active">
+         <img src="image/photo2.jpg">
+         <img src="image/photo3.jpg">
+         <img src="image/photo1.jpeg">
+
+      </div>
+
+
+
+      <div class="contenthero">
+          <h1>Cyber Security Basics</h1>
+          <p>Learn how to protect systems, networks, and data from cyber attacks.</p>
+          <a href="quiz.html" class="btn-go">Go to Quiz</a>
+      </div>
+
+
+      <div class="slider-controls">
+           <span class="prev">&#10094;</span>
+           <span class="next">&#10095;</span>
+      </div>
+  
+  </div>
+
+
+</section>
+
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<div class="side-icons position-fixed top-50 translate-middle-y end-0 me-2 d-flex flex-column gap-2 z-3">
+  
+  <a href="#" class="icon-box d-flex justify-content-center align-items-center">
+    <i class="bi bi-facebook"></i>
+  </a>
+
+  <a href="#" class="icon-box d-flex justify-content-center align-items-center">
+    <i class="bi bi-twitter-x"></i>
+  </a>
+
+  <a href="#" class="icon-box d-flex justify-content-center align-items-center">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <a href="#" class="icon-box d-flex justify-content-center align-items-center">
+    <i class="bi bi-instagram"></i>
+  </a>
+
+  <a href="#" class="icon-box d-flex justify-content-center align-items-center">
+    <i class="bi bi-linkedin"></i>
+  </a>
+
+</div>
+
+
+
+<!-- What is Cyber Security -->
+<section class="section">
+  <div class="container text-center">
+    <h2>What is Cyber Security?</h2>
+    <p>
+      Cyber security is the practice of protecting systems, networks,
+      and data from digital attacks.
+    </p>
+    <button class="btn btn-primary mt-3 btn2">Learn More</button>
+  </div>
+</section>
+
+
+
+
+
+<!-- Cards -->
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-header text-center mb-5">
+      <h2>Recognizing the Most Common Digital Threats</h2>
+    </div>
+      
+    <div class="row text-center">
+
+      <div class="col-md-4 mb-4">
+        <div class="cyber-card">
+          <h4>Phishing Attacks</h4>
+          <p>Fake emails designed to steal sensitive information.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="cyber-card">
+          <h4>Malware</h4>
+          <p>Malicious software that damages your device.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="cyber-card">
+          <h4>Password Safety</h4>
+          <p>Strong passwords protect your accounts Safe.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<br>    
+<br>
+
+
+
+<section>
+<div class="cyber-section">
+
+  <div class="item">
+    <h3 class="saca">Security Awareness Assessment</h3>
+    <p id="content1" class="content">
+      "We evaluate users’ cybersecurity knowledge through interactive questions to identify their strengths and weaknesses."
+    </p>
+  </div>
+
+  <div class="item" onclick="toggleContent(2)">
+    <h3>Digital Behavior & Risk Analysis</h3>
+    <p id="content2" class="content">
+      "We analyze users’ online behavior to detect potential risks and security vulnerabilities."
+    </p>
+  </div>
+
+  <div class="item" onclick="toggleContent(3)">
+    <h3>Education & Protection Guidance</h3>
+    <p id="content3" class="content">
+      "We provide simple educational content and practical tips to help users protect their data and online accounts."
+    </p>
+  </div>
+
+</div>
+</section>
+
+
+
+
+<!-- Code Translator & Security Levels -->
+<div class="containertranslate my-5">
+  <h2>Translate Code Between Programming Languages</h2>
+
+  <div class="controls">
+    <select id="fromLang">
+      <option>Python</option>
+      <option>JavaScript</option>
+      <option>Java</option>
+    </select>
+
+    <select id="toLang">
+      <option >JavaScript</option>
+      <option>Python</option>
+      <option>Java</option>
+    </select>
+
+    <button onclick="translateCode()">Translate</button>
+  </div>
+
+  <textarea id="inputCode" placeholder="Write your code here..."></textarea>
+
+  <textarea id="outputCode" placeholder="Translated code..." readonly></textarea>
+
+  <button class="copy" onclick="copyText()">Copy</button>
+</div>
+
+
+
+
+
+<section class="sectionmove bg-light py-5">
+  <div class="container text-center  imgmove">
+  </div>
+</section>
+
+
+
+
+<!-- Security Levels Section -->
+<section class="container my-5">
+  <div class="row g-4 justify-content-center">
+
+    <!-- Level 1 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="security-tile">
+        <img src="image/59139f5d0bb0a56a85a697d253a0e353.png" alt="" class="img-fluid mx-auto d-block">
+        <div class="tile-body">
+          <h5>Beginner Level</h5>
+          <p>Assess basic cybersecurity knowledge and identify entry-level skills.</p>
+          <button class="btn btn-warning">Start Assessment</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Level 2 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="security-tile">
+        <img src="image/343754b5cde01a64ea4acf964d28f318.png" alt="" class="img-fluid mx-auto d-block">
+        <div class="tile-body">
+          <h5>Junior Level</h5>
+          <p>Evaluate networking fundamentals and security awareness.</p>
+          <button class="btn btn-warning">Start Assessment</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Level 3 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="security-tile">
+        <img src="image/cac405b0a4e8ed78fc34593ff8ec4f3f.png" alt="" class="img-fluid mx-auto d-block">
+        <div class="tile-body">
+          <h5>Intermediate Level</h5>
+          <p>Analyze threats, vulnerabilities, and system security skills.</p>
+          <button class="btn btn-warning">Start Assessment</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Level 4 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="security-tile">
+        <img src="image/0b85a06d3a3a738b0f02fee141bc9b97.png" alt="" class="img-fluid mx-auto d-block">
+        <div class="tile-body">
+          <h5>Advanced Level</h5>
+          <p>Test penetration testing and incident response capabilities.</p>
+          <button class="btn btn-warning">View Report</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Level 5 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="security-tile">
+        <img src="image/f833ca2c5d92e0a0f77520a9582d49df.png" alt="" class="img-fluid mx-auto d-block">
+        <div class="tile-body">
+          <h5>Professional Level</h5>
+          <p>Detailed evaluation with performance metrics and insights.</p>
+          <button class="btn btn-warning">View Report</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Level 6 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="security-tile">
+        <img src="image/c5ae805b15c9adfd620e1a01a5aaa164.png" alt="" class="img-fluid mx-auto d-block">
+        <div class="tile-body">
+          <h5>Expert Level</h5>
+          <p>Full cybersecurity audit and risk analysis report import.</p>
+          <button class="btn btn-warning">View Report</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Level 7 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="security-tile">
+        <img src="image/WhatsApp Image 2026-01-11 at 9.51.50 AM.jpeg" alt="" class="img-fluidl mx-auto d-block">
+        <div class="tile-body">
+          <h5>Red Team Path</h5>
+          <p>Offensive security simulation with detailed attack scenarios.</p>
+          <button class="btn btn-warning">Explore</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Level 8 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="security-tile">
+        <img src="image/WhatsApp Image 2026-01-11 at 9.51.50 AM (2).jpeg" alt=""class="img-fluidl mx-auto d-block">
+        <div class="tile-body">
+          <h5>Blue Team Path</h5>
+          <p>Defensive security assessment with monitoring & detection.</p>
+          <button class="btn btn-warning">Explore</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- Security Levels Section -->
+<section class="sectionmove bg-light py-5">
+  <div class="container text-center  imgmove">
+  </div>
+</section>
+
+
+<!-- Cyber Security Appreciation Section -->
+
+<section class="container my-5">
+
+  <div class="section-title">..Cyber Security Appreciation..</div>
+
+  <div class="row justify-content-center g-4">
+
+    <!-- Card 1 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="THANKCARD1">
+        <div class="card-title">Cyber Security Awareness</div>
+        <div class="date">June 22, 2023</div>
+
+        <img src="image/WhatsApp Image 2026-01-11 at 5.00.02 PM.jpeg"class="profile-img" alt="">
+
+        <h5>Network Security</h5>
+        <p>Protecting networks from unauthorized access and cyber threats.</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4 col-sm-6">
+
+      <div class="THANKCARD2">
+
+        <div class="card-title">Cyber Defense</div>
+        <div class="date">June 22, 2023</div>
+
+        <img src="image/WhatsApp Image 2026-01-11 at 5.00.02 PM (1).jpeg"     class="profile-img" alt="">
+
+        <h5>Ethical Hacking</h5>
+        <p>Detecting system vulnerabilities before attackers exploit them.</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4 col-sm-6">
+
+      <div class="THANKCARD3">
+
+        <div class="card-title">Information Protection</div>
+        <div class="date">June 22, 2023</div>
+
+        <img src="image/WhatsApp Image 2026-01-11 at 5.00.02 PM (2).jpeg" class="profile-img" alt="">
+
+        <h5>Data Encryption</h5>
+        <p>Securing sensitive data using modern encryption techniques.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="py-5">
+  <div class="container">
+
+    <!-- Card 1 -->
+    <div class="card shadow-lg border-0 mb-5">
+      <div class="row g-0 align-items-center">
+        
+        <div class="col-md-6 p-4 bigsub order-2 order-md-1">
+          <h1 class="text-primary"><em>Cyber Security Assessment</em></h1>
+          <span class="text-info border-bottom border-info pb-1 d-inline-block mb-3">
+            Updated: Jan 2026
+          </span>
+
+          <p class="text-muted">
+            This cyber security project evaluates your knowledge in network security,
+            threats, and protection techniques.  
+            Take the quiz to determine your current level and receive a detailed
+            security report with recommendations to improve your skills.
+          </p>
+
+          <div class="d-flex gap-3">
+            <button class="btn btn-primary rounded-pill px-4">
+              <i class="fa-solid fa-shield-halved"></i> Start Quiz
+            </button>
+            <button class="btn btn-secondary rounded-pill px-4">
+              <i class="fa-solid fa-clock"></i> 10 mins
+            </button>
+          </div>
+        </div>
+
+        <div class="col-md-6 order-1 order-md-2">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b"
+               class="img-fluid1 h-100 w-100 object-fit-cover"
+               alt="Cyber Security">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card shadow-lg border-0 mb-5">
+      <div class="row g-0 align-items-center">
+
+        <div class="col-md-6 ">
+          <img src="image/lukas-ktmQBr5hNd8-unsplash.jpg"
+               class="img-fluid2 h-100 w-100 object-fit-cover"
+               alt="Cyber Security">
+        </div>
+
+        <div class="col-md-6 p-4 bigsub order-2 order-md-1">
+          <h1 class="text-primary"><em>How It Works</em></h1>
+          <span class="text-info border-bottom border-info pb-1 d-inline-block mb-3">
+            Updated: Jan 2026
+          </span>
+
+          <p class="text-muted">
+   The assessment begins with a structured quiz that covers essential cyber security topics, ranging from basic principles to advanced awareness questions.
+Each answer contributes to an overall score, which is then used to classify the user into a specific skill level: Beginner, Intermediate, or Advanced.
+          <div class="d-flex gap-3">
+            <button class="btn btn-primary rounded-pill px-4">
+              <i class="fa-solid fa-shield-halved"></i> Start Quiz
+            </button>
+            <button class="btn btn-secondary rounded-pill px-4">
+              <i class="fa-solid fa-clock"></i> 10 mins
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card shadow-lg border-0">
+      <div class="row g-0 align-items-center">
+
+        <div class="col-md-6 p-4 bigsub order-2 order-md-1">
+          <h1 class="text-primary"><em>Report & Benefits</em></h1>
+          <span class="text-info border-bottom border-info pb-1 d-inline-block mb-3">
+            Updated: Jan 2026
+          </span>
+
+          <p class="text-muted">
+            After completing the quiz, the system automatically generates a detailed report outlining the user’s cyber security level.
+The report includes a summary of performance, an explanation of the result, and personalized recommendations for improving security knowledge and skills.
+          </p>
+
+          <div class="d-flex gap-3">
+            <button class="btn btn-primary rounded-pill px-4">
+              <i class="fa-solid fa-shield-halved"></i> Start Quiz
+            </button>
+            <button class="btn btn-secondary rounded-pill px-4">
+              <i class="fa-solid fa-clock"></i> 10 mins
+            </button>
+          </div>
+        </div>
+
+        <div class="col-md-6 order-1 order-md-2">
+          <img src="image/nasa-1lfI7wkGWZ4-unsplash.jpg"
+               class="img-fluid3 h-100 w-100 object-fit-cover"
+               alt="Cyber Security">
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<section class="container my-5">
+  <div class="row justify-content-center g-4">
+
+    <!-- WhatsApp -->
+    <div class="col-md-3 col-sm-6 d-flex justify-content-center">
+      <div class="social-box">
+        <h6>Subscribe Now</h6>
+        <img src="image/f2e740de468e90eebbdb579830b7d86f.png" class="img-fluid-whatsapp">
+        <a href="2">Go To Link</a>
+      </div>
+    </div>
+
+    <!-- Instagram -->
+    <div class="col-md-3 col-sm-6 d-flex justify-content-center">
+      <div class="social-box">
+        <h6>Subscribe Now</h6>
+       <img src="image/eyestetix-studio-Xv1L5geXv8k-unsplash 3.png" class="img-fluid-instagram">
+        <a href="2">Go To Link</a>
+      </div>
+    </div>
+
+    <!-- LinkedIn -->
+    <div class="col-md-3 col-sm-6 d-flex justify-content-center">
+      <div class="social-box">
+        <h6>Subscribe Now</h6>
+        <img src="image/alexander-shatov-9Zjd7PE_FRM-unsplash.png"  class="img-fluid-linkedin">
+        <a href="2">Go To Link</a>
+      </div>
+    </div>
+
+    <!-- Twitter -->
+    <div class="col-md-3 col-sm-6 d-flex justify-content-center">
+      <div class="social-box">
+        <h6>Subscribe Now</h6>
+        <img src="image/e2279942c4a5df65759740816674bca5.png" class="img-fluid-twitter">
+        <a href="2">Go To Link</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- Footer -->
+
+<footer class="cyber-footer mt-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- About Project -->
+      <div class="col-md-4 mb-4">
+        <img src="image/1b3ca38c92885e3d4835e97cc27b4381.png" class="footer-icon d-block mx-auto">
+        <h5>Cyber Security Platform</h5>
+        <p>
+          A smart platform focused on cybersecurity awareness,
+          ethical hacking fundamentals, and security assessments.
+        </p>
+      </div>
+
+      <!-- Important Links -->
+      <div class="col-md-4 mb-4">
+        <img src="image/aaf0866e1384568a7b87c2e8521866e7.png" class="footer-icon d-block mx-auto">
+        <h5>Assessment System</h5>
+        <ul class="list-unstyled">
+          <li>Security Knowledge Test</li>
+          <li>Level Classification</li>
+          <li>Performance Analysis</li>
+          <li>Detailed Security Report</li>
+        </ul>
+      </div>
+
+      <!-- Vision -->
+      <div class="col-md-4 mb-4">
+        <img src="image/daf46def7d8390f3ab85b895b5a84d14.png" class="footer-icon d-block mx-auto">
+        <h5>Our Vision</h5>
+        <p>
+          Helping users understand their cybersecurity level,
+          discover vulnerabilities, and improve their defensive skills
+          through guided reports and insights.
+        </p>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom text-center">
+      © 2026 Cyber Security Assessment Platform | Designed by <span>Shams</span>
+    </div>
+  </div>
+</footer>
+<!-- End Footer -->
+
+
+
+<script src="js/bootstrap.min.js"></script>
+<script src="js/stars.js"></script>
+<script src="js/script.js"></script>
+
+
+<script>
+  // Bootstrap Carousel Control (manual)
+  const heroCarousel = document.getElementById('heroCarousel');
+  const carousel = new bootstrap.Carousel(heroCarousel, {
+    interval: false,   // مش هيتغير أوتوماتيك
+    wrap: true         // لو عايزة يرجع من الأول بعد آخر صورة
+  });
+
+  // Optional: ممكن تتحكم في الأسهم بالـ JS لو عايزة إضافات خاصة
+  const prevBtn = heroCarousel.querySelector('.carousel-control-prev');
+  const nextBtn = heroCarousel.querySelector('.carousel-control-next');
+
+  prevBtn.addEventListener('click', () => {
+    carousel.prev();
+  });
+
+  nextBtn.addEventListener('click', () => {
+    carousel.next();
+  });
+</script>
+
+
+
+
+
+<script>
+    // دالة الترجمة
+function translateCode() {
+  const input = document.getElementById("inputCode").value;
+  const from = document.getElementById("fromLang").value;
+  const to = document.getElementById("toLang").value;
+
+  let output = "";
+
+  // محاكاة الترجمة من Python لـ JavaScript
+  if (from === "Python" && to === "JavaScript") {
+    output = input
+      .replace(/print\((.*)\)/g, 'console.log($1)')
+      .replace(/\bTrue\b/g, 'true')
+      .replace(/\bFalse\b/g, 'false');
+  } else {
+    output = "// Translation simulation\n" + input;
+  }
+
+  document.getElementById("outputCode").value = output;
+}
+
+// دالة النسخ
+function copyText() {
+  const output = document.getElementById("outputCode");
+  output.select();
+  output.setSelectionRange(0, 99999); // للهواتف
+  navigator.clipboard.writeText(output.value)
+    .then(() => alert("Code copied!"))
+    .catch(err => alert("Failed to copy: " + err));
+}
+
+</script>
+
+
+
+
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const slides = document.querySelectorAll(".slider .list img");
+  const nextBtn = document.querySelector(".slider-controls .next");
+  const prevBtn = document.querySelector(".slider-controls .prev");
+
+  let current = 0;
+
+  function showSlide(index) {
+    slides.forEach(img => img.classList.remove("active"));
+    slides[index].classList.add("active");
+  }
+
+  nextBtn.addEventListener("click", () => {
+    current = (current + 1) % slides.length;
+    showSlide(current);
+  });
+
+  prevBtn.addEventListener("click", () => {
+    current = (current - 1 + slides.length) % slides.length;
+    showSlide(current);
+  });
+});
+</script>
+<script>
+  const registerBtn = document.getElementById("registerBtn");
+  const okBtn = document.getElementById("okBtn");
+  const loginBox = document.getElementById("loginBox");
+  const successBox = document.getElementById("successBox");
+  const loginToggle = document.getElementById("loginToggle");
+  const overlay = document.querySelector(".overlay");
+
+  registerBtn.addEventListener("click", function () {
+    loginBox.style.display = "none";
+    successBox.style.display = "block";
+  });
+
+  okBtn.addEventListener("click", function () {
+    successBox.style.display = "none";
+    loginToggle.checked = false; // close login
+  });
+
+  overlay.addEventListener("click", function () {
+    loginToggle.checked = false;
+  });
+</script>
+
+
+
+
+</body>
+</html>
